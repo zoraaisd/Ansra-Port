@@ -36,7 +36,7 @@ export default function PageWrapper({
                     enter: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.33, 1, 0.68, 1] } },
                     exit: { opacity: 0, transition: { duration: 0.3 } }
                 }}
-                className="min-h-screen bg-[#040814] pt-24"
+                className="min-h-screen bg-[#040814] pt-24 overflow-x-hidden"
             >
                 {children}
             </motion.main>

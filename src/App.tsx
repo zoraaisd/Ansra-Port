@@ -31,7 +31,7 @@ function App() {
   return (
     <HelmetProvider>
       <Router>
-        <div className="flex flex-col min-h-screen bg-[#040814] text-[#F8FAFC]">
+        <div className="flex flex-col min-h-screen bg-[#040814] text-[#F8FAFC] overflow-x-hidden">
           <Navbar />
           <div className="flex-grow">
             <AnimatedRoutes />

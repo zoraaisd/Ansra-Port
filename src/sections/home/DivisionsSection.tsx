@@ -52,7 +52,7 @@ export default function DivisionsSection() {
                     <SectionHeader
                         subtitle="Our Portfolio"
                         title="Enterprise Divisions"
-                        className="mb-0 text-ansar-text-dark text-center items-center md:text-left md:items-start"
+                        className="mb-0 text-ansar-text-dark"
                     />
 
                     <Link
