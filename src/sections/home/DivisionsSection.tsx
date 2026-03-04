@@ -2,14 +2,14 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import SectionHeader from "../../components/ui/SectionHeader";
 import DivisionCard from "../../components/ui/DivisionCard";
+import lounge from "../../assets/lounge.webp"
 
 const divisions = [
     {
         title: "Kensei Lounge",
         description:
             "Kensei Lounge with Operating 147 Snooker Lounge and Dip & Dash QSRs.",
-        image:
-            "https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=800&auto=format&fit=crop",
+        image: lounge,
         link: "/divisions#food",
         delay: 0.1,
     },
@@ -52,7 +52,7 @@ export default function DivisionsSection() {
                     <SectionHeader
                         subtitle="Our Portfolio"
                         title="Enterprise Divisions"
-                        className="mb-0 text-ansar-text-dark"
+                        className="mb-0 text-ansar-text-dark text-center items-center md:text-left md:items-start"
                     />
 
                     <Link

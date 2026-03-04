@@ -41,7 +41,7 @@ export default function TradingDivisionSection() {
                         </div>
 
                         {/* Strategic Position Badge */}
-                        <div className="absolute -bottom-5 left-8 right-8 glass-panel bg-ansar-purple-midnight/90 backdrop-blur-xl border border-white/10 p-5 rounded-xl">
+                        <div className="mt-4 sm:absolute sm:-bottom-5 sm:left-8 sm:right-8 glass-panel bg-ansar-purple-midnight/90 backdrop-blur-xl border border-white/10 p-5 rounded-xl">
                             <div className="flex items-center gap-3">
                                 <div className="w-10 h-10 rounded-full bg-ansar-gold/20 flex items-center justify-center">
                                     <TrendingUp size={18} className="text-ansar-gold" />
@@ -60,6 +60,7 @@ export default function TradingDivisionSection() {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.8, delay: 0.2 }}
+                        className="pt-0 sm:pt-8"
                     >
                         {/* Division Header */}
                         <div className="flex items-center gap-4 mb-6">

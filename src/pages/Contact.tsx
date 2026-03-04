@@ -8,16 +8,16 @@ const contactInfo = [
     {
         icon: <Mail size={22} />,
         label: "Email",
-        value: "contact@ansargroup.com",
-        href: "mailto:contact@ansargroup.com",
+        value: "ansar@zoraglobalai.com",
+        href: "mailto:ansar@zoraglobalai.com",
         color: "text-ansar-purple-light",
         bg: "bg-ansar-purple/10",
     },
     {
         icon: <Phone size={22} />,
         label: "Phone",
-        value: "+91 00000 00000",
-        href: "tel:+910000000000",
+        value: "+91 8 124 123 000",
+        href: "tel:+918124123000",
         color: "text-ansar-gold",
         bg: "bg-ansar-gold/10",
     },
@@ -119,7 +119,7 @@ export default function Contact() {
                             transition={{ duration: 0.7, delay: 0.2 }}
                             className="lg:col-span-7"
                         >
-                            <div className="bg-white border border-gray-100 shadow-xl rounded-3xl p-10">
+                            <div className="bg-white border border-gray-100 shadow-xl rounded-3xl p-5 sm:p-10">
                                 {submitted ? (
                                     <motion.div
                                         initial={{ opacity: 0, scale: 0.9 }}

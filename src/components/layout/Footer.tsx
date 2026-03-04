@@ -1,63 +1,84 @@
-import { Link } from 'react-router-dom';
-import { Mail, MapPin, Phone, ArrowUpRight, Linkedin, Twitter } from 'lucide-react';
+import { Link } from "react-router-dom";
+import { Linkedin, Mail, MapPin, Download } from "lucide-react";
+import { FaXTwitter } from "react-icons/fa6";
 
 export default function Footer() {
     return (
-        <footer className="bg-ansar-purple-midnight border-t border-white/10 pt-20 pb-10 relative overflow-hidden">
-            {/* Background glow */}
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-[200px] bg-ansar-purple-light/10 blur-[100px] rounded-full pointer-events-none" />
+        <footer className="bg-ansar-purple-midnight text-ansar-text-soft pt-16 pb-8 border-t border-white/10">
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
-                    {/* Brand Col */}
-                    <div className="lg:col-span-1">
-                        <Link to="/" className="flex items-center gap-3 mb-6 inline-block">
-                            <div className="w-10 h-10 rounded-sm bg-ansar-purple-light flex items-center justify-center border border-white/20">
-                                <span className="font-heading font-bold text-xl text-white tracking-widest">A</span>
-                            </div>
-                            <div className="flex flex-col">
-                                <span className="font-heading font-semibold text-lg leading-tight tracking-wide text-white">ANSAR GROUP</span>
-                                <span className="text-[10px] tracking-[0.2em] text-ansar-gold-light/70 uppercase">of Companies</span>
-                            </div>
-                        </Link>
-                        <p className="text-gray-400 text-sm leading-relaxed mb-6 pr-4">
-                            Institutional Excellence. Ethical Leadership. Sustainable Growth. Building a legacy of structured governance and multi-sector innovation.
-                        </p>
-                        <div className="flex gap-4">
-                            <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:text-white hover:border-white transition-all hover:bg-white/10">
-                                <Linkedin size={18} />
-                            </a>
-                            <a href="#" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:text-white hover:border-white transition-all hover:bg-white/10">
-                                <Twitter size={18} />
-                            </a>
-                        </div>
+            <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                {/* ── Brand / Founder ── */}
+                <div>
+                    <h3 className="font-heading text-2xl font-bold text-white">
+                        Dr. Advocate S. Ansar Ali
+                    </h3>
+                    <p className="text-ansar-gold text-xs tracking-[0.3em] mt-2 uppercase">
+                        Chairman &amp; Founder
+                    </p>
+                    <p className="mt-4 text-sm leading-relaxed">
+                        Institutional Excellence. Ethical Leadership. Sustainable Growth.
+                    </p>
+
+                    {/* Social Icons */}
+                    <div className="flex gap-4 mt-6">
+                        <a href="#" className="w-9 h-9 flex items-center justify-center rounded-full border border-white/20 hover:bg-ansar-purple-light transition">
+                            <Linkedin size={16} />
+                        </a>
+                        <a href="#" className="w-9 h-9 flex items-center justify-center rounded-full border border-white/20 hover:bg-ansar-purple-light transition">
+                            <FaXTwitter size={14} />
+                        </a>
+                        <a href="mailto:executive@ansargroup.com" className="w-9 h-9 flex items-center justify-center rounded-full border border-white/20 hover:bg-ansar-purple-light transition">
+                            <Mail size={16} />
+                        </a>
                     </div>
 
-                    {/* Divisions */}
+                    {/*
+            ── Download Business Card ──
+            Place your file at: public/business-card.pdf
+            The `download` attribute triggers the browser save dialog.
+          */}
+                    <a
+                        href="/business-card.pdf"
+                        download
+                        className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl
+                       border border-ansar-gold/50 text-ansar-gold text-sm font-semibold
+                       hover:bg-ansar-gold hover:text-ansar-purple-midnight
+                       transition-all duration-300 group w-fit"
+                    >
+                        <Download size={15} className="group-hover:animate-bounce" />
+                        Download Business Card
+                    </a>
+                </div>
+
+                {/*
+          ── Enterprises + Quick Links ──
+          Mobile  → side-by-side in a 2-col sub-grid  (grid-cols-2)
+          md+     → each becomes its own column        (md:contents dissolves the wrapper)
+        */}
+                <div className="grid grid-cols-2 gap-6 md:contents">
+
+                    {/* Enterprises */}
                     <div>
-                        <h4 className="font-heading text-lg font-semibold text-white mb-6 tracking-wide">Enterprises</h4>
-                        <ul className="space-y-4">
+                        <h4 className="font-semibold text-white mb-4">Enterprises</h4>
+                        <ul className="space-y-3 text-sm">
                             <li>
-                                <Link to="/divisions" className="text-gray-400 hover:text-ansar-purple-light transition-colors text-sm flex items-center group">
-                                    <ArrowUpRight size={14} className="mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all" />
-                                    Kensei Food & Beverages
+                                <Link to="/divisions#food" className="hover:text-ansar-purple-light transition-colors">
+                                    Kensei Food &amp; Beverages
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/divisions" className="text-gray-400 hover:text-ansar-purple-light transition-colors text-sm flex items-center group">
-                                    <ArrowUpRight size={14} className="mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all" />
+                                <Link to="/divisions#tech" className="hover:text-ansar-purple-light transition-colors">
                                     Zora Global AI Technologies
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/divisions" className="text-gray-400 hover:text-ansar-purple-light transition-colors text-sm flex items-center group">
-                                    <ArrowUpRight size={14} className="mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all" />
+                                <Link to="/divisions#international" className="hover:text-ansar-purple-light transition-colors">
                                     Optimus Global Manpower
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/divisions" className="text-gray-400 hover:text-ansar-purple-light transition-colors text-sm flex items-center group">
-                                    <ArrowUpRight size={14} className="mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all" />
+                                <Link to="/divisions#trading" className="hover:text-ansar-purple-light transition-colors">
                                     A.S. Traders
                                 </Link>
                             </li>
@@ -66,66 +87,63 @@ export default function Footer() {
 
                     {/* Quick Links */}
                     <div>
-                        <h4 className="font-heading text-lg font-semibold text-white mb-6 tracking-wide">Quick Links</h4>
-                        <ul className="space-y-4">
+                        <h4 className="font-semibold text-white mb-4">Quick Links</h4>
+                        <ul className="space-y-3 text-sm">
                             <li>
-                                <Link to="/about" className="text-gray-400 hover:text-ansar-purple-light transition-colors text-sm flex items-center group">
-                                    <ArrowUpRight size={14} className="mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all" />
+                                <Link to="/about" className="hover:text-ansar-gold transition-colors">
                                     About the Group
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/divisions" className="text-gray-400 hover:text-ansar-purple-light transition-colors text-sm flex items-center group">
-                                    <ArrowUpRight size={14} className="mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all" />
+                                <Link to="/divisions" className="hover:text-ansar-gold transition-colors">
                                     Our Divisions
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/leadership" className="text-gray-400 hover:text-ansar-purple-light transition-colors text-sm flex items-center group">
-                                    <ArrowUpRight size={14} className="mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all" />
-                                    Leadership &amp; Governance
+                                <Link to="/leadership" className="hover:text-ansar-gold transition-colors">
+                                    Leadership
                                 </Link>
                             </li>
                             <li>
-                                <Link to="/contact" className="text-gray-400 hover:text-ansar-purple-light transition-colors text-sm flex items-center group">
-                                    <ArrowUpRight size={14} className="mr-2 opacity-0 -ml-5 group-hover:opacity-100 group-hover:ml-0 transition-all" />
-                                    Contact Us
+                                <Link to="/contact" className="hover:text-ansar-gold transition-colors">
+                                    Contact
                                 </Link>
                             </li>
                         </ul>
                     </div>
 
-                    {/* Contact */}
-                    <div>
-                        <h4 className="font-heading text-lg font-semibold text-white mb-6 tracking-wide">Corporate Office</h4>
-                        <ul className="space-y-4">
-                            <li className="flex items-start text-sm text-gray-400">
-                                <MapPin size={18} className="mr-3 text-ansar-purple-light shrink-0 mt-0.5" />
-                                <span>Executive Headquarters<br />Ansar Group Corporate Tower<br />Mumbai, India</span>
-                            </li>
-                            <li className="flex items-center text-sm text-gray-400">
-                                <Mail size={18} className="mr-3 text-ansar-purple-light" />
-                                <a href="mailto:executive@ansargroup.com" className="hover:text-white transition-colors">executive@ansargroup.com</a>
-                            </li>
-                            <li className="flex items-center text-sm text-gray-400">
-                                <Phone size={18} className="mr-3 text-ansar-purple-light" />
-                                <span>+91 (0) 22 4000 0000</span>
-                            </li>
-                        </ul>
+                </div>
+
+                {/* ── Corporate Office + Map ── */}
+                <div>
+                    <h4 className="font-semibold text-white mb-4">Corporate Office</h4>
+
+                    <div className="flex gap-2 text-sm">
+                        <MapPin size={16} className="mt-1 shrink-0 text-ansar-gold" />
+                        <p>
+                            Ground Floor, No:12 Rajiv Gandhi Salai,
+                            Srinivasa Nagar, Kandhanchavadi,
+                            Perungudi, Chennai – 600096
+                        </p>
+                    </div>
+
+                    {/* Map */}
+                    <div className="mt-5 rounded-lg overflow-hidden border border-white/10">
+                        <iframe
+                            src="https://www.google.com/maps?q=Zora+Global+Ai+Technologies+Private+Limited,Perungudi,Chennai&output=embed"
+                            className="w-full h-32 border-0"
+                            loading="lazy"
+                        />
                     </div>
                 </div>
 
-                <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
-                    <p className="text-gray-500 text-xs text-center md:text-left">
-                        &copy; {new Date().getFullYear()} Ansar Group of Companies. All rights reserved.
-                    </p>
-                    <div className="flex gap-6 text-xs text-gray-500">
-                        <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-                        <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
-                        <a href="#" className="hover:text-white transition-colors">Legal Disclaimer</a>
-                    </div>
-                </div>
             </div>
+
+            {/* Bottom Bar */}
+            <div className="mt-12 border-t border-white/10 pt-6 text-center text-xs text-gray-400">
+                © 2026 Ansar Group of Companies. All rights reserved.
+            </div>
+
         </footer>
     );
 }

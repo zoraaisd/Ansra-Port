@@ -3,7 +3,11 @@ import PageWrapper from '../components/layout/PageWrapper';
 import HeroSection from '../sections/home/HeroSection';
 import OverviewSection from '../sections/home/OverviewSection';
 import DivisionsSection from '../sections/home/DivisionsSection';
-import VisionPreviewSection from '../sections/home/VisionPreviewSection';
+import CorporateInsightsSection from '../sections/home/CorporateInsightsSection';
+import MilestonesSection from '../sections/home/MilestonesSection';
+import AchievementsSection from '../sections/home/AchievementsSection';
+import GrowthProjectionSection from '../sections/home/GrowthProjectionSection';
+import StrategicCTASection from '../sections/home/StrategicCTASection';
 
 export default function Home() {
     const { scrollYProgress } = useScroll();
@@ -15,7 +19,11 @@ export default function Home() {
             <HeroSection heroY={heroY} heroOpacity={heroOpacity} />
             <OverviewSection />
             <DivisionsSection />
-            <VisionPreviewSection />
+            <CorporateInsightsSection />
+            <MilestonesSection />
+            <AchievementsSection />
+            <GrowthProjectionSection />
+            <StrategicCTASection />
         </PageWrapper>
     );
 }

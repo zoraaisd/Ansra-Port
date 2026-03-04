@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import zoraIcon from "../../assets/Zora Icon.png"; // adjust path if needed
+import zoraIcon from "../../assets/Zora Icon.webp";
 /* ===============================
    TOP HEADER ICON ONLY
    (Change this freely)

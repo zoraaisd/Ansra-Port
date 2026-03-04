@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import ansarLogo from "../../assets/Kensie-logo.png"; // adjust path if needed
+import ansarLogo from "../../assets/Kensie-logo.webp";
 
 export default function AboutHeroSection() {
   return (
@@ -56,14 +56,14 @@ export default function AboutHeroSection() {
           >
             {/* <div className="relative bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-16 shadow-2xl"> */}
 
-              {/* Soft Inner Glow */}
-              {/* <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-white/5 to-transparent pointer-events-none" /> */}
+            {/* Soft Inner Glow */}
+            {/* <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-white/5 to-transparent pointer-events-none" /> */}
 
-              <img
-                src={ansarLogo}
-                alt="Ansar Group Logo"
-                className="relative w-80 lg:w-96 object-contain"
-              />
+            <img
+              src={ansarLogo}
+              alt="Ansar Group Logo"
+              className="relative w-80 lg:w-96 object-contain"
+            />
             {/* </div> */}
           </motion.div>
 

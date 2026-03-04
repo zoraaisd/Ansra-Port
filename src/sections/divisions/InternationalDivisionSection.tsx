@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import internationalIcon from "../../assets/opt-logo.png"; // 🔥 your PNG icon
+import internationalIcon from "../../assets/opt-logo.webp";
 
 // ─── INTERNATIONAL SERVICES DIVISION ─────────────────────────────────────────
 // Subsidiaries:
@@ -61,14 +61,14 @@ export default function InternationalDivisionSection() {
           </div>
         </div>
 
-        <p className="text-ansar-text-dark/70 max-w-3xl leading-relaxed mb-4 ml-14">
+        <p className="text-ansar-text-dark/70 max-w-3xl leading-relaxed mb-4 sm:ml-14">
           The International Services Division facilitates global mobility
           through two specialized subsidiaries under Kensie Holdings.
           Operations are governed by structured compliance mechanisms aligned
           with international manpower regulations.
         </p>
 
-        <div className="ml-14 mb-16">
+        <div className="sm:ml-14 mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ansar-gold/10 border border-ansar-gold/20 text-ansar-gold text-xs font-semibold tracking-wide uppercase">
             Compliance-Driven International Operations
           </div>

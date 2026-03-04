@@ -102,7 +102,7 @@ export default function Navbar() {
                                 </Link>
                             ))}
                             <div className="pt-4 px-3">
-                                <a href="mailto:contact@ansargroup.com" className="btn-primary w-full flex justify-center py-3 border border-ansar-purple-light/20">
+                                <a href="mailto:ansar@zoraglobalai.com" className="btn-primary w-full flex justify-center py-3 border border-ansar-purple-light/20">
                                     Executive Contact
                                 </a>
                             </div>

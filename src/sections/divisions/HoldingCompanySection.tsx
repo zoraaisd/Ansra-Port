@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Building2, Calendar, ArrowRight } from 'lucide-react';
-import kenseiLogo from '../../assets/Kensie-logo.png';
+import kenseiLogo from '../../assets/Kensie-logo.webp';
 
 // ─── HOLDING COMPANY IDENTITY ───────────────────────────────────────────────
 // Kensie is the umbrella holding company under which all divisions operate.

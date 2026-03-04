@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Map, Zap, Network, Store } from "lucide-react";
-import SectionHeader from "../../components/ui/SectionHeader";
+
 
 const visionTargets = [
   {
@@ -43,18 +43,18 @@ export default function VisionTimelineSection() {
         <div className="text-white">
           <div className="mb-16 max-w-4xl">
 
-  <p className="text-ansar-gold tracking-[0.3em] uppercase text-xs font-semibold mb-6">
-    The Roadmap Ahead
-  </p>
+            <p className="text-ansar-gold tracking-[0.3em] uppercase text-xs font-semibold mb-6">
+              The Roadmap Ahead
+            </p>
 
-  <h2 className="text-4xl md:text-6xl font-heading font-bold leading-tight text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.6)]">
-    Strategic Vision{" "}
-    <span className="bg-gradient-to-r from-ansar-gold to-ansar-purple-light bg-clip-text text-transparent">
-      2026–2030
-    </span>
-  </h2>
+            <h2 className="text-4xl md:text-6xl font-heading font-bold leading-tight text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.6)]">
+              Strategic Vision{" "}
+              <span className="bg-gradient-to-r from-ansar-gold to-ansar-purple-light bg-clip-text text-transparent">
+                2026–2030
+              </span>
+            </h2>
 
-</div>
+          </div>
         </div>
 
         <div className="max-w-3xl mb-24">
@@ -85,9 +85,8 @@ export default function VisionTimelineSection() {
               return (
                 <div
                   key={index}
-                  className={`relative flex flex-col md:flex-row items-center ${
-                    isEven ? "md:flex-row-reverse" : ""
-                  }`}
+                  className={`relative flex flex-col md:flex-row items-center ${isEven ? "md:flex-row-reverse" : ""
+                    }`}
                 >
 
                   {/* Timeline Icon Node */}
@@ -106,12 +105,11 @@ export default function VisionTimelineSection() {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.7 }}
-                    className={`ml-20 md:ml-0 md:w-1/2 ${
-                      isEven ? "md:pr-24 text-right" : "md:pl-24"
-                    }`}
+                    className={`ml-16 sm:ml-20 md:ml-0 md:w-1/2 ${isEven ? "md:pr-24 text-right" : "md:pl-24"
+                      }`}
                   >
 
-                    <div className="relative bg-white/95 backdrop-blur-xl border border-white/20 p-10 rounded-3xl shadow-2xl group hover:-translate-y-2 transition-all duration-500 overflow-hidden">
+                    <div className="relative bg-white/95 backdrop-blur-xl border border-white/20 p-6 sm:p-10 rounded-3xl shadow-2xl group hover:-translate-y-2 transition-all duration-500 overflow-hidden">
 
                       {/* Hover Gradient Glow */}
                       <div className="absolute inset-0 bg-gradient-to-r from-ansar-purple-light/10 to-ansar-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />

@@ -20,8 +20,8 @@ export default function SectionHeader({
     alignment === 'center'
       ? 'text-center items-center'
       : alignment === 'right'
-      ? 'text-right items-end'
-      : 'text-left items-start';
+        ? 'text-right items-end'
+        : 'text-left items-start';
 
   return (
     <div className={`flex flex-col ${alignClass} mb-12 ${className}`}>

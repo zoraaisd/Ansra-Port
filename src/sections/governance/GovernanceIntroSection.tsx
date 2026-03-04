@@ -34,7 +34,7 @@ export default function GovernanceIntroSection() {
                         initial={{ opacity: 0, scale: 0.9 }}
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.8, delay: 0.2 }}
-                        className="relative aspect-square max-h-[500px] rounded-full border border-white/10 p-8 glass-card flex items-center justify-center bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[#F9FAFB] to-transparent"
+                        className="relative aspect-square max-h-[280px] sm:max-h-[400px] lg:max-h-[500px] rounded-full border border-white/10 p-8 glass-card flex items-center justify-center bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[#F9FAFB] to-transparent mx-auto w-full"
                     >
                         {/* Concentric circles representing layers of compliance */}
                         <div className="absolute inset-4 rounded-full border border-ansar-purple/20 animate-[spin_60s_linear_infinite]" />
