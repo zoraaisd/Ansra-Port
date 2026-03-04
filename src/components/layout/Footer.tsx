@@ -28,7 +28,7 @@ export default function Footer() {
                         <a href="#" className="w-9 h-9 flex items-center justify-center rounded-full border border-white/20 hover:bg-ansar-purple-light transition">
                             <FaXTwitter size={14} />
                         </a>
-                        <a href="mailto:executive@ansargroup.com" className="w-9 h-9 flex items-center justify-center rounded-full border border-white/20 hover:bg-ansar-purple-light transition">
+                        <a href="mailto:ansar@zoraglobalai.com" className="w-9 h-9 flex items-center justify-center rounded-full border border-white/20 hover:bg-ansar-purple-light transition">
                             <Mail size={16} />
                         </a>
                     </div>
@@ -39,8 +39,8 @@ export default function Footer() {
             The `download` attribute triggers the browser save dialog.
           */}
                     <a
-                        href="/business-card.pdf"
-                        download
+                        href="/Ansar-BusinessCard.pdf"
+                        download="Ansar-BusinessCard.pdf"
                         className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl
                        border border-ansar-gold/50 text-ansar-gold text-sm font-semibold
                        hover:bg-ansar-gold hover:text-ansar-purple-midnight

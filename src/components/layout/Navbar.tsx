@@ -63,7 +63,7 @@ export default function Navbar() {
                                 <div className="absolute bottom-0 left-0 w-full h-[2px] bg-white/0 group-hover:bg-white/20 transition-colors" />
                             </Link>
                         ))}
-                        <a href="mailto:contact@ansargroup.com" className="btn-primary py-2 px-5 text-sm ml-4 border border-ansar-purple-light/20">
+                        <a href="mailto:executive@ansargroup.com" className="btn-primary py-2 px-5 text-sm ml-4 border border-ansar-purple-light/20">
                             Executive Contact
                         </a>
                     </nav>
