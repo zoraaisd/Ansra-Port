@@ -82,6 +82,11 @@ export default function Footer() {
                                     A.S. Traders
                                 </Link>
                             </li>
+                            <li>
+                                <Link to="/divisions#lucky" className="hover:text-ansar-purple-light transition-colors">
+                                    Lucky International Trade Services
+                                </Link>
+                            </li>
                         </ul>
                     </div>
 

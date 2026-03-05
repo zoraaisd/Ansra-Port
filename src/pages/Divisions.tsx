@@ -7,6 +7,7 @@ import TechDivisionSection from '../sections/divisions/TechDivisionSection';
 import InternationalDivisionSection from '../sections/divisions/InternationalDivisionSection';
 import TradingDivisionSection from '../sections/divisions/TradingDivisionSection';
 import CorporateGovernanceSection from '../sections/divisions/CorporateGovernanceSection';
+import LuckySection from '../sections/divisions/LuckySection';
 
 export default function Divisions() {
     const { hash } = useLocation();
@@ -29,6 +30,7 @@ export default function Divisions() {
             <TechDivisionSection />
             <InternationalDivisionSection />
             <TradingDivisionSection />
+            <LuckySection />
             <CorporateGovernanceSection />
         </PageWrapper>
     );

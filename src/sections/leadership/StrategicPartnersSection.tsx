@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import SectionHeader from "../../components/ui/SectionHeader";
-import aashikImage from "../../assets/Co-Founder.webp";
-import sadhamImage from "../../assets/Co-Founder.webp";
+import aashikImage from "../../assets/aashik1.webp";
+import sadhamImage from "../../assets/sadham.webp";
 
 const partners = [
   {
@@ -21,12 +21,12 @@ const partners = [
     role: "Co-Founder, Optimus Global",
     image: sadhamImage,
     bio: `As Co-Founder of Optimus Global, Dr. K. Sadham Hussain contributes legal expertise, governance structuring, and international compliance advisory, strengthening institutional foundations across entities.`,
-      achievements: [
-        "Recognized by the Indian Book of World Records.",
-        "Recognized by the American Book of World Records.",
-        "President – Voice for Men, Tamil Nadu Chapter (Malaysia Association).",
-        "Strategic legal advisory across manpower and international services."
-      ]
+    achievements: [
+      "Recognized by the Indian Book of World Records.",
+      "Recognized by the American Book of World Records.",
+      "President – Voice for Men, Tamil Nadu Chapter (Malaysia Association).",
+      "Strategic legal advisory across manpower and international services."
+    ]
   }
 ];
 

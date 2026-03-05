@@ -49,15 +49,36 @@ const contactInfo = [
 
 export default function Contact() {
     const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
-    const [submitted, setSubmitted] = useState(false);
+    const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
         setForm({ ...form, [e.target.name]: e.target.value });
     };
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
-        setSubmitted(true);
+        setStatus('loading');
+
+        try {
+            const FORMSPREE_URL = 'https://formspree.io/f/xwvrevdl';
+
+            const response = await fetch(FORMSPREE_URL, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify(form)
+            });
+
+            if (response.ok) {
+                setStatus('success');
+            } else {
+                setStatus('error');
+            }
+        } catch (error) {
+            setStatus('error');
+        }
     };
 
     return (
@@ -120,7 +141,7 @@ export default function Contact() {
                             className="lg:col-span-7"
                         >
                             <div className="bg-white border border-gray-100 shadow-xl rounded-3xl p-5 sm:p-10">
-                                {submitted ? (
+                                {status === 'success' ? (
                                     <motion.div
                                         initial={{ opacity: 0, scale: 0.9 }}
                                         animate={{ opacity: 1, scale: 1 }}
@@ -134,7 +155,7 @@ export default function Contact() {
                                             Thank you for reaching out. A member of our executive office will respond within 2 business days.
                                         </p>
                                         <button
-                                            onClick={() => { setSubmitted(false); setForm({ name: '', email: '', subject: '', message: '' }); }}
+                                            onClick={() => { setStatus('idle'); setForm({ name: '', email: '', subject: '', message: '' }); }}
                                             className="mt-8 text-ansar-purple-light text-sm font-semibold hover:underline"
                                         >
                                             Send another message
@@ -144,6 +165,12 @@ export default function Contact() {
                                     <form onSubmit={handleSubmit} className="space-y-6">
                                         <h3 className="text-xl font-heading font-bold text-ansar-text-dark mb-2">Send a Message</h3>
                                         <p className="text-sm text-ansar-text-dark/50 mb-6">All fields marked with * are required.</p>
+
+                                        {status === 'error' && (
+                                            <div className="p-4 rounded-xl bg-red-50 text-red-600 text-sm border border-red-100 mb-6">
+                                                Oops! There was a problem submitting your form. Please try again or use the email address listed above.
+                                            </div>
+                                        )}
 
                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                             <div>
@@ -205,10 +232,11 @@ export default function Contact() {
 
                                         <button
                                             type="submit"
-                                            className="w-full flex items-center justify-center gap-3 btn-primary py-4 rounded-xl text-sm font-semibold tracking-wide"
+                                            disabled={status === 'loading'}
+                                            className="w-full flex items-center justify-center gap-3 btn-primary py-4 rounded-xl text-sm font-semibold tracking-wide disabled:opacity-70 disabled:cursor-not-allowed"
                                         >
                                             <Send size={16} />
-                                            Submit Inquiry
+                                            {status === 'loading' ? 'Sending...' : 'Submit Inquiry'}
                                         </button>
                                     </form>
                                 )}

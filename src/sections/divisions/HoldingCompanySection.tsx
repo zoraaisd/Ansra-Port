@@ -11,8 +11,9 @@ import kenseiLogo from '../../assets/Kensie-logo.webp';
 const divisions = [
     { label: "Food & Hospitality", route: "#food" },
     { label: "Technology & AI", route: "#tech" },
-    { label: "International Services", route: "#international" },
+    { label: "Educational Sector", route: "#international" },
     { label: "Trading & Industrial", route: "#trading" },
+    { label: "Lucky International Trade Services", route: "#lucky" },
 ];
 
 export default function HoldingCompanySection() {
@@ -67,7 +68,7 @@ export default function HoldingCompanySection() {
                                 <Building2 size={18} className="text-ansar-gold" />
                                 <div>
                                     <p className="text-xs text-gray-400 uppercase tracking-widest">Subsidiaries</p>
-                                    <p className="text-white font-semibold">4 Core Divisions</p>
+                                    <p className="text-white font-semibold">5 Core Divisions</p>
                                 </div>
                             </div>
                         </div>
