@@ -54,32 +54,33 @@ export default function StrategicPartnersSection() {
               className="bg-white rounded-3xl shadow-xl overflow-hidden border border-white/20 flex flex-col"
             >
 
-              {/* IMAGE */}
-              <div className="relative h-[420px] overflow-hidden">
-                <img
-                  src={partner.image}
-                  alt={partner.name}
-                  className="w-full h-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
-              </div>
+              <div className="p-10 flex flex-col flex-1 items-center">
 
-              {/* CONTENT */}
-              <div className="p-10 flex flex-col flex-1">
+                {/* IMAGE */}
+                <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden shrink-0 border-4 border-ansar-gold/20 shadow-xl mb-6 bg-gray-50">
+                  <img
+                    src={partner.image}
+                    alt={partner.name}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
 
-                <h3 className="text-2xl font-heading font-bold text-ansar-text-dark mb-2">
-                  {partner.name}
-                </h3>
+                {/* HEADER */}
+                <div className="text-center w-full mb-8">
+                  <h3 className="text-2xl font-heading font-bold text-ansar-text-dark mb-2">
+                    {partner.name}
+                  </h3>
+                  <p className="text-ansar-gold uppercase tracking-wide text-sm font-semibold">
+                    {partner.role}
+                  </p>
+                </div>
 
-                <p className="text-ansar-gold uppercase tracking-wide text-sm font-semibold mb-6">
-                  {partner.role}
-                </p>
-
-                <p className="text-ansar-text-dark/80 leading-relaxed mb-8 font-light">
+                {/* CONTENT */}
+                <p className="text-ansar-text-dark/80 leading-relaxed mb-8 font-light text-left w-full">
                   {partner.bio}
                 </p>
 
-                <div className="border-t border-gray-100 pt-6 mt-auto">
+                <div className="border-t border-gray-100 pt-6 mt-auto w-full text-left">
                   <h4 className="text-sm font-semibold tracking-widest uppercase text-ansar-purple mb-4">
                     Key Achievements
                   </h4>

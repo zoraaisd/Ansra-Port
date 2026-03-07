@@ -1,9 +1,10 @@
 import { motion } from 'framer-motion';
 import { ExternalLink, Target, Layers } from 'lucide-react';
 
-import snooker from '../../assets/snookers3.webp';
+import snooker from '../../assets/snookers32.webp';
 import dipdash from '../../assets/dip5.webp';
 import foodIcon from "../../assets/Kensie-logo.webp";
+import gaming from "../../assets/GOW.webp";
 
 /* Brand Logos */
 import dipLogo from "../../assets/DipDash-logo.webp";
@@ -49,7 +50,7 @@ const brands = [
         name: "Game of War",
         tagline: "Competitive Gaming & Console Arena",
         url: BRAND_URLS.gameOfWar,
-        image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800&auto=format&fit=crop",
+        image: gaming,
         logo: gameLogo,
         highlights: [
             "Esports-ready gaming infrastructure",
